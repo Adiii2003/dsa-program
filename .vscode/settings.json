@@ -1,0 +1,26 @@
+{
+  "files.associations": {
+    "new": "cpp",
+    "iostream": "cpp",
+    "unordered_map": "cpp",
+    "vector": "cpp",
+    "map": "cpp",
+    "iterator": "cpp",
+    "tuple": "cpp",
+    "valarray": "cpp"
+  },
+  "code-runner.runInTerminal": true,
+  "code-runner.clearPreviousOutput": true,
+  "code-runner.ignoreSelection": true,
+  "editor.formatOnSave": true,
+  "editor.tabSize": 4,
+  "editor.detectIndentation": false,
+  "editor.wordWrap": "on",
+  "editor.minimap.enabled": false,
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1000,
+  "terminal.integrated.scrollback": 10000,
+  "C_Cpp.updateChannel": "Insiders",
+  "C_Cpp.intelliSenseEngine": "Tag Parser",
+  "C_Cpp.intelliSenseEngineFallback": "Enabled"
+}
