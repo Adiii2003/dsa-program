@@ -9,7 +9,7 @@ public:
 
     Stack(int size) // stack constructor value initialize krta haii
     {
-        arr = new int(size);
+        arr = new int(size);    
         this->size = size;
         this->top = -1;
     }
@@ -22,7 +22,7 @@ public:
             arr[i]=s.arr[i];
         }
     }
-    //destructor
+    //destructor`
     ~Stack(){
         delete[] arr;
     }
