@@ -108,6 +108,7 @@ void printFirstNEAGTIVE(int *arr, int n, int k)
     for (int index = k; index < n; index++)
     {
         // aage badhne saii purani window ka answer check krlo
+        //1st window ka answer print krdo
         if (dq.empty())
         {
             cout << "0" << "\n";
