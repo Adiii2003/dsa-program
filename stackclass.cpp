@@ -9,21 +9,24 @@ public:
 
     Stack(int size) // stack constructor value initialize krta haii
     {
-        arr = new int(size);    
+        arr = new int(size);
         this->size = size;
         this->top = -1;
     }
-    //copy constructor
-    Stack(const Stack &s){
-        size=s.size();
-        top=s.top;
-        arr=new int[size];
-        for(int i=0;i<size;i++){
-            arr[i]=s.arr[i];
+    // copy constructor
+    Stack(const Stack &s)
+    {
+        size = s.size();
+        top = s.top;
+        arr = new int[size];
+        for (int i = 0; i < size; i++)
+        {
+            arr[i] = s.arr[i];
         }
     }
-    //destructor`
-    ~Stack(){
+    // destructor`
+    ~Stack()
+    {
         delete[] arr;
     }
     void push(int data)
@@ -96,6 +99,7 @@ public:
         }
         else
         {
+            arr[top] = 0;
             top--;
         }
     }
